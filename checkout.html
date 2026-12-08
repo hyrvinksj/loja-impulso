@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalizar compra — Impulso</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="checkout" class="page-checkout">
+
+  <div data-slot="header"></div>
+
+  <main class="checkout container" id="conteudo">
+    <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><span aria-current="page">Finalizar compra</span></nav>
+    <h1 class="checkout__title"><svg aria-hidden="true"><use href="#i-lock"/></svg>Finalizar compra</h1>
+    <ol class="stepper" data-stepper></ol>
+    <div class="checkout__grid">
+      <div class="checkout__main" data-step-host></div>
+      <aside class="summary" data-summary aria-label="Resumo do pedido"></aside>
+    </div>
+  </main>
+
+  <div data-slot="footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/product-art.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages/checkout.js"></script>
+</body>
+</html>

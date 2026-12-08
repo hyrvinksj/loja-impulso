@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impulso — Jogue sem limites</title>
+  <meta name="description" content="Roupas, calçados e acessórios para quem vive o esporte dentro e fora das quadras. Basquete, futebol e corrida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="inicio">
+
+  <div data-slot="topbar"></div>
+  <div data-slot="header"></div>
+
+  <main>
+    <!-- ===== HERO — CARROSSEL 3D ===== -->
+    <section class="hero" id="hero" aria-roledescription="carrossel" aria-label="Destaques da Impulso">
+      <div class="hero__stage">
+
+        <!-- Slide 1 — Basquete -->
+        <article class="hero-slide hero-slide--basquete is-active" aria-roledescription="slide" aria-label="1 de 2: Basquete">
+          <div class="hero__bg"></div>
+          <div class="hero__photo">
+            <img src="assets/hero/basquete-jogador.jpg" alt="Jogador da Impulso saltando em direção à cesta com a bola na mão, a sola do tênis em primeiro plano" class="hero__img" fetchpriority="high">
+            <img src="assets/hero/basquete-sola.png" alt="" class="hero__sole hero__sole--full" aria-hidden="true">
+          </div>
+          <div class="container hero__content">
+            <h1 class="hero__title">Jogue<br>sem<br>limites.</h1>
+            <p class="hero__lead">Roupas, calçados e acessórios para quem vive o esporte dentro e fora das quadras.</p>
+            <div class="hero__ctas">
+              <a href="categoria.html?c=camisetas" class="btn btn--dark">Compre agora <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a href="#sobre" class="btn btn--ghost">Conheça a Impulso</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 — Corrida -->
+        <article class="hero-slide hero-slide--corrida" aria-roledescription="slide" aria-label="2 de 2: Corrida" aria-hidden="true">
+          <div class="hero__bg hero__bg--run"></div>
+          <div class="hero__photo">
+            <img src="assets/hero/corrida-corredora.jpg" alt="Corredora da Impulso em alta velocidade numa avenida ao pôr do sol, com o tênis de corrida em primeiro plano" class="hero__img">
+            <img src="assets/hero/corrida-tenis.png" alt="" class="hero__sole hero__sole--full" aria-hidden="true">
+          </div>
+          <div class="container hero__content">
+            <h2 class="hero__title">Supere<br>seus<br>limites.</h2>
+            <p class="hero__lead">Equipamentos e roupas para transformar cada quilômetro em uma conquista.</p>
+            <div class="hero__ctas">
+              <a href="categoria.html?c=corrida" class="btn btn--dark" tabindex="-1">Explore a coleção <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a href="categoria.html?c=calcados&amp;modalidade=corrida" class="btn btn--ghost" tabindex="-1">Compre agora</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="hero__controls container">
+        <button type="button" class="hero__arrow" data-hero-prev aria-label="Slide anterior"><svg aria-hidden="true"><use href="#i-chev-left"/></svg></button>
+        <div class="hero__dots" role="tablist" aria-label="Escolher slide">
+          <button type="button" class="hero__dot is-active" role="tab" aria-selected="true" aria-label="Basquete" data-hero-dot="0"><span>01</span><i></i></button>
+          <button type="button" class="hero__dot" role="tab" aria-selected="false" aria-label="Corrida" data-hero-dot="1"><span>02</span><i></i></button>
+        </div>
+        <button type="button" class="hero__arrow" data-hero-next aria-label="Próximo slide"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+      </div>
+    </section>
+
+    <!-- ===== INSTITUCIONAL + BENEFÍCIOS ===== -->
+    <section class="about container" id="sobre">
+      <div class="about__text reveal">
+        <span class="accent-line"></span>
+        <h2 class="about__title">O esporte<br>não começa<br>no placar.</h2>
+        <p class="about__body">Começa quando alguém <strong>sente que pertence.</strong> A Impulso nasceu para derrubar as barreiras econômicas que tantas vezes deixam atletas de fora do esporte.</p>
+        <p class="about__quote">Acreditamos no talento, não no bolso.</p>
+        <p class="about__stat"><strong>+10.000</strong> atletas jogam de Impulso</p>
+      </div>
+
+      <figure class="about__photo reveal">
+        <img src="assets/institucional/corredor-orla-por-do-sol.jpg" alt="Corredor com camiseta e short Impulso correndo na orla ao pôr do sol, entre palmeiras e à beira da água" loading="lazy">
+      </figure>
+
+      <ul class="perks">
+        <li class="reveal">
+          <button type="button" class="perk" data-action="exchange">
+            <svg class="perk__icon" aria-hidden="true"><use href="#i-exchange"/></svg>
+            <span><strong class="perk__title">Troca em até 30 dias</strong><span>Compre com mais tranquilidade.</span></span>
+          </button>
+        </li>
+        <li class="reveal">
+          <button type="button" class="perk" data-action="delivery">
+            <svg class="perk__icon perk__icon--wide" aria-hidden="true"><use href="#i-van"/></svg>
+            <span><strong class="perk__title">Entrega para todo o Brasil</strong><span>Receba seus produtos onde estiver.</span></span>
+          </button>
+        </li>
+        <li class="reveal">
+          <button type="button" class="perk" data-action="security">
+            <svg class="perk__icon" aria-hidden="true"><use href="#i-secure"/></svg>
+            <span><strong class="perk__title">Compra segura</strong><span>Proteção durante o processo de compra.</span></span>
+          </button>
+        </li>
+        <li class="reveal">
+          <button type="button" class="perk" data-action="size-guide">
+            <svg class="perk__icon" aria-hidden="true"><use href="#i-headset"/></svg>
+            <span><strong class="perk__title">Atendimento especializado</strong><span>Ajudamos você a escolher o tamanho ideal.</span></span>
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== NOSSOS PRODUTOS — CATEGORIAS ===== -->
+    <section class="products container" id="produtos">
+      <div class="section-head">
+        <h2 class="section-title">Nossos produtos</h2>
+        <a href="categoria.html?c=roupas" class="link-arrow">Ver todos <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="cats cats--six" data-categories></div>
+    </section>
+
+    <!-- ===== DESTAQUES ===== -->
+    <section class="featured container">
+      <div class="section-head">
+        <h2 class="section-title">Destaques da semana</h2>
+        <a href="categoria.html?c=roupas&amp;ordem=vendidos" class="link-arrow">Ver mais <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="grid grid--4" data-featured></div>
+    </section>
+
+    <!-- ===== UNIVERSO ESPORTIVO ===== -->
+    <section class="band" id="universo">
+      <div class="container band__inner">
+        <div class="band__text reveal">
+          <span class="accent-line accent-line--light"></span>
+          <h2 class="band__title">Universo<br>esportivo.</h2>
+        </div>
+        <div class="band__copy reveal">
+          <p>Basquete, futebol e corrida: três paixões, uma mesma energia. Encontre o equipamento certo para a sua modalidade e jogue do seu jeito.</p>
+          <div class="band__links">
+            <a href="categoria.html?c=roupas&amp;modalidade=basquete" class="btn btn--light">Basquete <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="categoria.html?c=camisas-de-times" class="btn btn--light">Futebol <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="categoria.html?c=corrida" class="btn btn--light">Corrida <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter container">
+      <div class="newsletter__text">
+        <h2 class="section-title">Faça parte do time</h2>
+        <p>Lançamentos, coleções e eventos antes de todo mundo.</p>
+      </div>
+      <form class="newsletter__form" data-newsletter novalidate>
+        <label for="nl-email" class="sr-only">E-mail</label>
+        <input id="nl-email" type="email" placeholder="Seu e-mail" autocomplete="email" required>
+        <button class="btn btn--dark" type="submit">Quero receber</button>
+        <span class="newsletter__msg" aria-live="polite"></span>
+      </form>
+    </section>
+  </main>
+
+  <div data-slot="footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/product-art.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

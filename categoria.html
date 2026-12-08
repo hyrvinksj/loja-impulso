@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos — Impulso</title>
+  <meta name="description" content="Roupas, calçados e acessórios esportivos Impulso.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="categoria">
+
+  <div data-slot="topbar"></div>
+  <div data-slot="header"></div>
+
+  <main class="shop container" id="conteudo">
+    <nav class="crumbs" aria-label="Você está em" data-crumbs></nav>
+
+    <header class="shop-head">
+      <span class="accent-line"></span>
+      <h1 class="shop-head__title" data-title></h1>
+      <p class="shop-head__desc" data-desc></p>
+    </header>
+
+    <div class="shop-toolbar">
+      <button type="button" class="btn btn--outline btn--sm filters-toggle" data-filters-open aria-controls="filters">
+        <svg aria-hidden="true"><use href="#i-filter"/></svg>Filtrar <span data-filter-count></span>
+      </button>
+      <p class="shop-count" data-count aria-live="polite"></p>
+      <div class="chips" data-chips></div>
+      <label class="sort">
+        <span>Ordenar por</span>
+        <select data-sort>
+          <option value="relevantes">Mais relevantes</option>
+          <option value="vendidos">Mais vendidos</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="lancamentos">Lançamentos</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="shop-layout">
+      <aside class="filters" id="filters" aria-label="Filtros">
+        <div class="filters__head">
+          <h2>Filtros</h2>
+          <button type="button" class="filters__close" data-filters-close aria-label="Fechar filtros"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+        </div>
+        <form class="filters__body" data-filters></form>
+        <div class="filters__foot">
+          <button type="button" class="btn btn--outline btn--block" data-clear>Limpar filtros</button>
+          <button type="button" class="btn btn--dark btn--block" data-filters-close>Ver <span data-apply-count></span></button>
+        </div>
+      </aside>
+      <div class="filters-backdrop" data-filters-close></div>
+
+      <section aria-label="Produtos">
+        <div class="grid grid--3" data-grid></div>
+      </section>
+    </div>
+  </main>
+
+  <div data-slot="footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/product-art.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages/category.js"></script>
+</body>
+</html>
